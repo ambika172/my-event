@@ -1,0 +1,26 @@
+2026-07-02 23:00:30.849: [INFO] VisibilityChanged: 0
+2026-07-02 23:00:30.905: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-07-02 23:00:30.910: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-07-02 23:00:30.915: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-07-02 23:00:30.920: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-07-02 23:00:30.925: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-07-02 23:00:30.930: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-07-02 23:00:30.936: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-07-02 23:00:30.944: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-07-02 23:00:30.950: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-07-02 23:00:30.956: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-07-02 23:00:30.961: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-07-02 23:00:30.979: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-07-02 23:00:30.979: [INFO] OnDoneLoading sync enabled: 0
+2026-07-02 23:00:31.003: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-07-02 23:00:33.915: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-07-02 23:00:33.934: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-07-02 23:00:33.944: [INFO] Primary account changed.
+2026-07-02 23:00:33.944: [INFO] OnPrimaryAccountChanged PrimaryAccountChangeEvent::Type::kSet
+2026-07-02 23:00:33.957: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-07-02 23:00:33.987: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-07-02 23:00:41.601: [INFO] Sync initialization duration: 7450ms
+2026-07-03 03:29:44.131: [INFO] VisibilityChanged: 0
+2026-07-03 03:29:44.206: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-07-03 03:29:44.206: [INFO] OnDoneLoading sync enabled: 1
+2026-07-03 03:29:56.422: [INFO] Sync initialization duration: 2302ms
